@@ -22,8 +22,10 @@ Names are case-sensitive once deployed.
 ## Before launch
 - `content.js`: set your real `email`,
   and check the four short-chapter titles match their clips.
-- `index.html`: set `og:image` to the full `https://` address of your banner,
-  so shared links show a preview.
+- Replace every `https://example.com` in `index.html`, `robots.txt` and `sitemap.xml`
+  with your real address. Share previews will not show an image until you do.
+- The share card is `assets/og-image.jpg` (1200 x 630). Replace it to use your own art.
+  Icons: `favicon-32.png`, `apple-touch-icon.png` (180), `icon-512.png`.
 
 ## Preview
 Run `python3 -m http.server` in this folder and open http://localhost:8000.

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stick &amp; Stories: animated stick-figure storytelling</title>
+<meta name="description" content="Timeless stories, history, and miracles brought to life through simple 2D stick-figure animation. New animated episodes every week.">
+<meta name="theme-color" content="#0B1120">
+<meta property="og:title" content="Stick &amp; Stories">
+<meta property="og:description" content="New animated stick-figure episodes every week.">
+<meta property="og:image" content="assets/banner.jpg"><!-- after deploying, use the full https:// address -->
+<link rel="icon" href="assets/placeholders/avatar.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<header class="hero">
+  <img class="backdrop" src="assets/banner.jpg" data-fallback="assets/placeholders/banner.svg" alt="">
+  <div class="hero-card">
+    <svg class="peeker" viewBox="0 0 90 70" aria-hidden="true">
+      <circle cx="40" cy="30" r="16"/><path d="M40 46v24M40 54L20 66M40 54l18-8"/>
+      <path class="wave" d="M58 46L72 22"/><circle class="eye" cx="35" cy="28" r="2"/><circle class="eye" cx="46" cy="28" r="2"/>
+    </svg>
+    <img class="avatar" src="assets/avatar.png" data-fallback="assets/placeholders/avatar.svg" alt="Stick & Stories channel avatar" width="104" height="104">
+    <h1>Stick &amp; Stories</h1>
+    <p id="tagline">Timeless stories, history, and miracles brought to life through simple 2D stick-figure animation. New animated episodes every week.</p>
+    <button class="btn" id="watchLatest" type="button">Watch latest episode</button>
+    <nav class="pills" id="pills" aria-label="Social channels"></nav>
+  </div>
+  <svg class="horizon" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#8a4b37" opacity=".55" d="M0 80Q180 25 380 70T760 62T1200 45V120H0Z"/>
+    <path fill="#131C31" d="M0 100Q240 60 480 95T900 80T1200 92V120H0Z"/>
+    <path fill="#0B1120" d="M0 112Q300 90 620 112T1200 106V120H0Z"/>
+  </svg>
+</header>
+
+<main>
+  <noscript><p class="wrap">Watch on <a href="https://www.youtube.com/@watchstickandstories">YouTube</a>, <a href="https://www.tiktok.com/@stickandstories2">TikTok</a>, <a href="https://www.instagram.com/watchstickandstories">Instagram</a> or <a href="https://www.facebook.com/stickandstories">Facebook</a>.</p></noscript>
+
+  <section class="wrap reveal" aria-labelledby="h-latest">
+    <h2 id="h-latest">Tonight's story</h2>
+    <article class="book" id="featured"></article>
+  </section>
+
+  <section class="wrap reveal" aria-labelledby="h-shelf">
+    <h2 id="h-shelf">The story shelf</h2>
+    <div class="grid" id="episodes"></div>
+    <h3>Short chapters</h3>
+    <div class="strip" id="shorts" tabindex="0" aria-label="Vertical chapters, scroll sideways"></div>
+  </section>
+
+  <section class="wrap reveal" aria-labelledby="h-follow">
+    <h2 id="h-follow">Pick your path</h2>
+    <div class="bento" id="bento"></div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <svg viewBox="0 0 120 60" aria-hidden="true"><circle cx="40" cy="14" r="8"/><path d="M40 22v18l-12 16M40 40l14 16M40 28l-14 8M40 28l22 4M64 18v38"/><circle class="lamp" cx="64" cy="14" r="6"/></svg>
+  <p>New animated episodes every week.</p>
+  <p>Business and collabs: <a id="email" href="mailto:hello@example.com">hello@example.com</a></p>
+</footer>
+
+<dialog id="player" aria-label="Episode player">
+  <form method="dialog"><button class="close">Close</button></form>
+  <div class="frame" id="frame"></div>
+  <a id="onYoutube" target="_blank" rel="noopener">Open on YouTube</a>
+</dialog>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -9,7 +9,6 @@
 window.SITE = {
   name: "Stick & Stories",
   tagline: "Timeless stories, history, and miracles brought to life through simple 2D stick-figure animation. New animated episodes every week.",
-  email: "hello@example.com",            // <- your business / collab email
 
   episodes: [
     {

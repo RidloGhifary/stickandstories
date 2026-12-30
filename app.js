@@ -16,8 +16,6 @@
   const thumb = (ep, i) => videoId(ep.youtube) ? `<div class="embed"><iframe src="https://www.youtube.com/embed/${videoId(ep.youtube)}" title="${esc(ep.title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>` : `<button type="button" class="thumb" data-ep="${i}" aria-label="Play: ${esc(ep.title)}">${img(ep.image, i ? "" : "assets/placeholders/ep-musa.svg")}<span class="play"></span></button>`;
 
   $("#tagline").textContent = S.tagline;
-  $("#email").textContent = S.email;
-  $("#email").href = "mailto:" + S.email;
   $("#pills").innerHTML = S.socials.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(s.name)}">${icons[s.id]}</a>`).join("");
 
   const latest = S.episodes[0];

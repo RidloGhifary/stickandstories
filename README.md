@@ -20,10 +20,8 @@ Names are case-sensitive once deployed.
 3. Deploy. The top block becomes the featured episode.
 
 ## Before launch
-- `content.js`: set your real `email`,
-  and check the four short-chapter titles match their clips.
-- Replace every `https://example.com` in `index.html`, `robots.txt` and `sitemap.xml`
-  with your real address. Share previews will not show an image until you do.
+- `content.js`: check the four short-chapter titles match their clips.
+- The site address is set to https://stickandstories.web.id/ in `index.html`, `robots.txt` and `sitemap.xml`.
 - The share card is `assets/og-image.jpg` (1200 x 630). Replace it to use your own art.
   Icons: `favicon-32.png`, `apple-touch-icon.png` (180), `icon-512.png`.
 

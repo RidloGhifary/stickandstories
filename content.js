@@ -27,6 +27,9 @@ window.SITE = {
     { title: "A Path Through the Sea", label: "Chapter 4", image: "assets/short-4.jpg", url: "https://d0u6xi2xhl.ufs.sh/f/tNNft0ZqBvqZro552xMVeDp8zJY4M5lPafnsOAUH6FGCTWyg" }
   ],
 
+  // Support link shown in the footer. Leave url "" to hide it.
+  support: { label: "Buy me a coffee", note: "Keep the stories coming.", url: "https://buymeacoffee.com/stickandstories" },
+
   comingNext: { title: "The next story is being drawn", note: "A new episode arrives every week." },
 
   socials: [

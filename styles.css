@@ -73,6 +73,9 @@ h1{font-size:clamp(2.1rem,9vw,3.2rem);margin-bottom:.6rem}
 .youtube{--accent:#ff5a4f}.tiktok{--accent:#35e0dc}.instagram{--accent:#f0619a}.facebook{--accent:#5b9cff}
 
 footer{text-align:center;padding-bottom:3rem}
+.support{display:inline-flex;flex-direction:column;align-items:center;gap:.1rem;margin-top:1rem;padding:.7rem 1.6rem;border-radius:18px;border:1px solid var(--amber);background:rgba(245,166,35,.1);color:var(--glow);text-decoration:none;font-weight:700;transition:box-shadow .2s,translate .2s}
+.support small{font-weight:400;color:var(--sand);font-size:.85rem}
+.support:hover{translate:0 -2px;box-shadow:0 0 26px rgba(245,166,35,.45)}
 footer svg{width:120px;height:60px;margin:0 auto .6rem;fill:none;stroke:var(--sand);stroke-width:2.5;stroke-linecap:round}
 footer .lamp{fill:var(--amber);stroke:none;filter:drop-shadow(0 0 8px var(--amber))}
 
